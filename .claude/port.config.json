@@ -1,5 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/b-at-neu/port/main/schema/port.config.schema.json",
+  "portVersion": "2.1",
   "tracker": "github",
   "repo": "SGAOperations/auth-sdk",
   "branches": {
@@ -31,12 +32,7 @@
         "run": "npm run check:package",
         "fix": null
       }
-    ],
-    "artifacts": "node scripts/port-artifacts.mjs",
-    "worktrees": "node scripts/port-worktrees.mjs",
-    "budget": "node scripts/port-budget.mjs",
-    "tick": null,
-    "forensics": null
+    ]
   },
   "docs": {
     "engineering": null,
@@ -54,9 +50,6 @@
     "release": false,
     "scope": false
   },
-  "release": {
-    "postPublishHook": null
-  },
   "reviewCycleCap": 5,
   "budget": {
     "wallClockMinutes": null
@@ -71,9 +64,6 @@
     "port.config.json"
   ],
   "extraAllow": [
-    "Bash(node scripts/port-artifacts.mjs *)",
-    "Bash(node scripts/port-worktrees.mjs *)",
-    "Bash(node scripts/port-budget.mjs *)",
     "Bash(npm ci *)",
     "Bash(npm run format *)",
     "Bash(npm run check:package *)",
